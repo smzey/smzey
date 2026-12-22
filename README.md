@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/gojo-void.svg" alt="smzey — Unlimited Void" width="840" />
+  <img src="assets/gojo-void-v2.svg" alt="smzey — Unlimited Void" width="840" />
 </p>
 
 <p align="center">
