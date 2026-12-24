@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" role="img" aria-label="smzey — Gojo Six Eyes ASCII">
+<style>
+text{font:8px Menlo,'DejaVu Sans Mono','Courier New',monospace;white-space:pre}
+.k{fill:#0d1117}.d{fill:#30363d}.m{fill:#6e7681}.l{fill:#c9d1d9}.w{fill:#f0f6fc}
+.b1{fill:#0284c7}.b2{fill:#38bdf8}.b3{fill:#7dd3fc}.b4{fill:#e0f2fe}.p{fill:#082f49}
+.h{fill:none;stroke:#38bdf8;stroke-linejoin:round}
+.h1{animation:br 4s ease-in-out infinite}.h2{stroke:#bae6fd;animation:br 4s ease-in-out -.5s infinite}
+@keyframes br{0%,100%{opacity:.38}50%{opacity:1}}
+.z{opacity:0;animation:z 2.4s ease-in-out infinite}.z1{animation-delay:-1.6s}.z2{animation-delay:-.8s}
+@keyframes z{0%,60%,100%{opacity:0}30%{opacity:.85}}
+.g{animation:g 8.0s steps(1,end) infinite}
+@keyframes g{0%{transform:none}15.00%{transform:translateX(-4.82px)}15.50%{transform:translateX(-14.45px)}28.75%{transform:translateX(-4.82px)}29.25%{transform:none}56.25%{transform:translateX(9.63px)}56.75%{transform:translateX(19.27px)}71.25%{transform:translateX(9.63px)}71.75%{transform:none}}
+.n{animation:n 8.0s steps(1,end) infinite}.o{opacity:0;animation:o 8.0s steps(1,end) infinite}
+@keyframes n{0%{opacity:1}39.38%{opacity:0}49.38%{opacity:1}}
+@keyframes o{0%{opacity:0}39.38%{opacity:1}49.38%{opacity:0}}
+.b{animation:b 8.0s steps(1,end) infinite}
+@keyframes b{0%{transform:none}38.12%{transform:translateY(2px)}43.12%{transform:none}56.25%{transform:translateY(-2px)}71.75%{transform:none}79.25%{transform:translateY(2px)}90.00%{transform:none}}
+@keyframes f0{0%{opacity:1}37.500%{opacity:0}44.000%{opacity:1}78.750%{opacity:0}83.500%{opacity:1}85.750%{opacity:0}91.000%{opacity:1}100%{opacity:1}}
+@keyframes f1{0%{opacity:0}37.500%{opacity:1}38.125%{opacity:0}42.750%{opacity:1}44.000%{opacity:0}78.750%{opacity:1}79.250%{opacity:0}82.625%{opacity:1}83.500%{opacity:0}85.750%{opacity:1}86.250%{opacity:0}89.875%{opacity:1}91.000%{opacity:0}100%{opacity:0}}
+@keyframes f2{0%{opacity:0}38.125%{opacity:1}38.750%{opacity:0}41.750%{opacity:1}42.750%{opacity:0}79.250%{opacity:1}79.750%{opacity:0}81.875%{opacity:1}82.625%{opacity:0}86.250%{opacity:1}86.750%{opacity:0}89.000%{opacity:1}89.875%{opacity:0}100%{opacity:0}}
+@keyframes f3{0%{opacity:0}38.750%{opacity:1}39.375%{opacity:0}40.875%{opacity:1}41.750%{opacity:0}79.750%{opacity:1}80.250%{opacity:0}81.250%{opacity:1}81.875%{opacity:0}86.750%{opacity:1}87.250%{opacity:0}88.250%{opacity:1}89.000%{opacity:0}100%{opacity:0}}
+@keyframes f4{0%{opacity:0}39.375%{opacity:1}40.875%{opacity:0}80.250%{opacity:1}81.250%{opacity:0}87.250%{opacity:1}88.250%{opacity:0}100%{opacity:0}}
+.f0{opacity:1;animation:f0 8.0s steps(1,end) infinite}
+.f1{opacity:0;animation:f1 8.0s steps(1,end) infinite}
+.f2{opacity:0;animation:f2 8.0s steps(1,end) infinite}
+.f3{opacity:0;animation:f3 8.0s steps(1,end) infinite}
+.f4{opacity:0;animation:f4 8.0s steps(1,end) infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="839" height="319" rx="10" fill="#0d1117" stroke="#21262d"/>
+<g class="g">
+<g class="h h1">
+<path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="6" stroke-opacity="0.035"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="12" stroke-opacity="0.033"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="18" stroke-opacity="0.032"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="24" stroke-opacity="0.031"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="30" stroke-opacity="0.029"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="36" stroke-opacity="0.028"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="42" stroke-opacity="0.027"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="48" stroke-opacity="0.026"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="54" stroke-opacity="0.024"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="60" stroke-opacity="0.023"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="66" stroke-opacity="0.022"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="72" stroke-opacity="0.020"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="78" stroke-opacity="0.019"/><path d="M497 174L496 183L495 192L492 201L488 209L483 217L477 224L471 230L463 236L455 240L447 243L438 246L429 247L419 247L410 246L401 243L393 240L385 236L377 230L371 224L365 217L360 209L356 201L353 192L352 183L351 174L352 165L353 156L356 147L360 139L365 131L371 124L377 118L385 112L393 108L401 105L410 102L419 101L429 101L438 102L447 105L455 108L463 112L471 118L477 124L483 131L488 139L492 147L495 156L496 165z" stroke-width="84" stroke-opacity="0.018"/>
+</g>
+<g class="h h2">
+<path d="M453 174L452 183L448 191L441 198L433 202L424 203L415 202L407 198L400 191L396 183L395 174L396 165L400 157L407 150L415 146L424 145L433 146L441 150L448 157L452 165z" stroke-width="5" stroke-opacity="0.030"/><path d="M453 174L452 183L448 191L441 198L433 202L424 203L415 202L407 198L400 191L396 183L395 174L396 165L400 157L407 150L415 146L424 145L433 146L441 150L448 157L452 165z" stroke-width="10" stroke-opacity="0.030"/><path d="M453 174L452 183L448 191L441 198L433 202L424 203L415 202L407 198L400 191L396 183L395 174L396 165L400 157L407 150L415 146L424 145L433 146L441 150L448 157L452 165z" stroke-width="15" stroke-opacity="0.030"/><path d="M453 174L452 183L448 191L441 198L433 202L424 203L415 202L407 198L400 191L396 183L395 174L396 165L400 157L407 150L415 146L424 145L433 146L441 150L448 157L452 165z" stroke-width="20" stroke-opacity="0.030"/><path d="M453 174L452 183L448 191L441 198L433 202L424 203L415 202L407 198L400 191L396 183L395 174L396 165L400 157L407 150L415 146L424 145L433 146L441 150L448 157L452 165z" stroke-width="25" stroke-opacity="0.030"/><path d="M453 174L452 183L448 191L441 198L433 202L424 203L415 202L407 198L400 191L396 183L395 174L396 165L400 157L407 150L415 146L424 145L433 146L441 150L448 157L452 165z" stroke-width="30" stroke-opacity="0.030"/>
+</g>
+<g class="b2">
+<text x="420.0" y="102.4"><tspan class="b1">.</tspan></text>
+<text x="391.1" y="110.4"><tspan class="b1">.:!!!!!!!!!:-.</tspan></text>
+<text x="376.7" y="118.4"><tspan class="b1">.//!'``-`````-`!!\:</tspan></text>
+<text x="371.8" y="126.4"><tspan class="b1">c/^---` `. `.```---"\\</tspan></text>
+<text x="362.2" y="134.4"><tspan class="b1">,c"!-``:</tspan>\<tspan class="b1">!</tspan>/c<tspan class="b1">-</tspan>!c\<tspan class="b1">\</tspan>\<tspan class="b1">:``-</tspan>/<tspan class="b1">\u.</tspan></text>
+<text x="357.4" y="142.4"><tspan class="b1">|</tspan><tspan class="b3">U</tspan><tspan class="b1">\</tspan>!<tspan class="b1">!-:</tspan>\/<tspan class="b3">u</tspan>Li<tspan class="b3">U</tspan>L<tspan class="b3">uC</tspan>c<tspan class="b3">u</tspan>C\<tspan class="b1">:,---7</tspan><tspan class="b3">U</tspan><tspan class="b1">.</tspan></text>
+<text x="352.6" y="150.4"><tspan class="b1">_</tspan><tspan class="b3">Z</tspan><tspan class="b1">\!``!</tspan>7<tspan class="b3">u</tspan>u<tspan class="b3">u</tspan><tspan class="b4">@@@</tspan><tspan class="b3">U</tspan><tspan class="b4">@</tspan><tspan class="b3">U</tspan><tspan class="b4">@U</tspan>uu<tspan class="b3">u</tspan>\<tspan class="b1">``!</tspan>/<tspan class="b1">7</tspan><tspan class="b3">h</tspan></text>
+<text x="352.6" y="158.4"><tspan class="b3">Zh</tspan>\!<tspan class="b1">-</tspan>=cc|<tspan class="b3">U</tspan><tspan class="b4">@</tspan><tspan class="b3">Uh</tspan>JC7J<tspan class="b3">h</tspan><tspan class="b4">@@</tspan><tspan class="b3">h</tspan>\|u/<tspan class="b1">-!/</tspan><tspan class="b3">U</tspan><tspan class="b1">L</tspan></text>
+<text x="352.6" y="166.4"><tspan class="b3">U</tspan><tspan class="b1">L:-`</tspan>/7J<tspan class="b4">@@</tspan><tspan class="b3">U</tspan>7c\\LCc<tspan class="b3">C</tspan><tspan class="b4">@@</tspan><tspan class="b3">U</tspan>Cc!<tspan class="b1">`'!J</tspan><tspan class="b3">s</tspan></text>
+<text x="347.8" y="174.4"><tspan class="b1">-</tspan><tspan class="b3">U</tspan><tspan class="b1">c</tspan>/<tspan class="b1">-</tspan>~u<tspan class="b3">uu</tspan><tspan class="b4">@@</tspan><tspan class="b3">C</tspan>Cccc\cCC<tspan class="b3">U</tspan><tspan class="b4">@@</tspan><tspan class="b3">uu</tspan>c<tspan class="b1">:!</tspan>\<tspan class="b1">J</tspan><tspan class="b3">U</tspan></text>
+<text x="347.8" y="182.4"><tspan class="b1">`</tspan><tspan class="b3">U</tspan><tspan class="b1">c!''</tspan>777<tspan class="b3">U</tspan><tspan class="b4">@</tspan><tspan class="b3">U</tspan>=cciiCzu<tspan class="b3">q</tspan><tspan class="b4">@</tspan><tspan class="b3">Z</tspan>C7"<tspan class="b1">`!</tspan>!<tspan class="b1">J</tspan><tspan class="b3">Z</tspan></text>
+<text x="352.6" y="190.4"><tspan class="b3">U</tspan><tspan class="b1">L</tspan>/<tspan class="b1">:-</tspan>i<tspan class="b3">uUU</tspan><tspan class="b4">@@</tspan><tspan class="b3">p</tspan>CCCssJ<tspan class="b3">q</tspan><tspan class="b4">@O</tspan><tspan class="b3">hh</tspan>u/<tspan class="b1">.:</tspan>!<tspan class="b3">Z</tspan><tspan class="b1">C</tspan></text>
+<text x="352.6" y="198.4"><tspan class="b1">l</tspan><tspan class="b3">h</tspan>/\<tspan class="b1">!"</tspan>"\<tspan class="b3">u</tspan><tspan class="b4">@@@@</tspan><tspan class="b3">UU</tspan><tspan class="b4">@</tspan><tspan class="b3">U</tspan><tspan class="b4">@@8</tspan><tspan class="b3">U</tspan>u/"<tspan class="b1">'!</tspan>!<tspan class="b1">i</tspan><tspan class="b3">U</tspan><tspan class="b1">`</tspan></text>
+<text x="357.4" y="206.4"><tspan class="b3">%u</tspan>/<tspan class="b1">:`</tspan>/<tspan class="b3">n</tspan>CC<tspan class="b3">U</tspan><tspan class="b4">@O@@@@</tspan><tspan class="b3">O</tspan><tspan class="b4">@</tspan><tspan class="b3">U</tspan>C<tspan class="b3">h</tspan>C<tspan class="b1">:-</tspan>!<tspan class="b1">\</tspan><tspan class="b3">u</tspan><tspan class="b1">/</tspan></text>
+<text x="357.4" y="214.4"><tspan class="b1">`</tspan><tspan class="b3">U</tspan><tspan class="b1">L</tspan>//<tspan class="b1">!'</tspan>!<tspan class="b3">uUhU</tspan><tspan class="b4">@</tspan>C<tspan class="b3">ZU</tspan>C<tspan class="b3">ZU</tspan>C<tspan class="b1">"!</tspan>!!<tspan class="b1">\</tspan><tspan class="b3">U</tspan><tspan class="b1">7</tspan></text>
+<text x="367.0" y="222.4"><tspan class="b1">%</tspan><tspan class="b3">U</tspan><tspan class="b1">c</tspan>!!/""!7<tspan class="b3">h</tspan>\7<tspan class="b3">h</tspan>/""/<tspan class="b1">\!</tspan>\<tspan class="b1">u</tspan><tspan class="b3">U</tspan><tspan class="b1">"</tspan></text>
+<text x="371.8" y="230.4"><tspan class="b1">"</tspan><tspan class="b3">hu</tspan><tspan class="b1">c</tspan>//<tspan class="b1">-</tspan>/<tspan class="b1">!</tspan>\<tspan class="b1">:-</tspan>\\<tspan class="b1">-</tspan>\/c<tspan class="b1">u</tspan><tspan class="b3">u</tspan><tspan class="b1">7`</tspan></text>
+<text x="381.5" y="238.4"><tspan class="b1">"%</tspan><tspan class="b3">uu</tspan><tspan class="b1">cc</tspan>/|\//i<tspan class="b1">cu</tspan><tspan class="b3">uU</tspan><tspan class="b1">"`</tspan></text>
+<text x="395.9" y="246.4"><tspan class="b1">'"==n</tspan><tspan class="b3">Uh</tspan><tspan class="b1">n=""`</tspan></text>
+</g>
+<g class="z z0 b4">
+<text x="400.7" y="134.4">\</text>
+<text x="405.6" y="142.4">LiU     C</text>
+<text x="410.4" y="150.4">@@    Uuu</text>
+<text x="439.3" y="158.4">@</text>
+<text x="357.4" y="166.4">L    7J@</text>
+<text x="357.4" y="174.4">c   uuu@@</text>
+<text x="448.9" y="182.4">@ZC7"</text>
+<text x="463.3" y="190.4">u</text>
+<text x="395.9" y="198.4">@@@               i</text>
+<text x="386.3" y="206.4">nCCU     @O</text>
+<text x="376.7" y="214.4">/   u      UCZ</text>
+<text x="376.7" y="222.4">c           / "</text>
+<text x="386.3" y="230.4">c            /</text>
+<text x="434.4" y="238.4">ic</text>
+</g>
+<g class="z z1 b4">
+<text x="415.2" y="134.4">c</text>
+<text x="367.0" y="142.4">\          Lu</text>
+<text x="362.2" y="150.4">\    7      U@     u\</text>
+<text x="376.7" y="158.4">=cc|U         @h\|u</text>
+<text x="395.9" y="166.4">@          @</text>
+<text x="386.3" y="190.4">UU@@        @Ohh</text>
+<text x="386.3" y="198.4">\u           Uu/</text>
+<text x="367.0" y="206.4">/          @@      C   \</text>
+<text x="415.2" y="214.4">@CZ         \</text>
+<text x="415.2" y="222.4">h\7h</text>
+<text x="415.2" y="238.4">|\</text>
+</g>
+<g class="z z2 b4">
+<text x="429.6" y="134.4">c</text>
+<text x="395.9" y="142.4">/u     Ccu</text>
+<text x="391.1" y="150.4">uuu@    U@</text>
+<text x="400.7" y="158.4">@                /</text>
+<text x="453.7" y="166.4">UCc</text>
+<text x="448.9" y="174.4">@@uuc</text>
+<text x="357.4" y="182.4">c   777U@</text>
+<text x="376.7" y="190.4">iu</text>
+<text x="434.4" y="198.4">@@8</text>
+<text x="405.6" y="206.4">@O@    @UCh</text>
+<text x="400.7" y="214.4">UhU      UC</text>
+<text x="405.6" y="222.4">!7           u</text>
+<text x="391.1" y="230.4">//           cu</text>
+<text x="400.7" y="238.4">cc/</text>
+</g>
+<g class="n"><path class="k" d="M410.4 160h28.9v8h-28.9zM405.6 168h38.5v8h-38.5zM405.6 176h33.7v8h-33.7zM415.2 184h19.3v8h-19.3z"/>
+<g class="p"><text x="410.4" y="166.4">:    :</text>
+<text x="405.6" y="174.4">:      :</text>
+<text x="405.6" y="182.4">:     :</text>
+<text x="415.2" y="190.4">::::</text></g></g>
+<g class="o"><path class="k" d="M410.4 152h28.9v8h-28.9zM405.6 160h38.5v8h-38.5zM400.7 168h48.2v8h-48.2zM400.7 176h43.3v8h-43.3zM405.6 184h38.5v8h-38.5zM415.2 192h14.4v8h-14.4z"/>
+<g class="p"><text x="410.4" y="158.4">::  ::</text>
+<text x="405.6" y="166.4">:      :</text>
+<text x="400.7" y="174.4">:        :</text>
+<text x="400.7" y="182.4">:</text>
+<text x="405.6" y="190.4">:     ::</text>
+<text x="415.2" y="198.4">:::</text></g></g>
+</g>
+<g class="w"><path class="k" d="M386.3 128h14.4v8h-14.4zM376.7 136h28.9v8h-28.9zM376.7 144h33.7v8h-33.7zM381.5 152h24.1v8h-24.1z"/>
+<text x="386.3" y="134.4">,u,</text>
+<text x="376.7" y="142.4">|@@@@@</text>
+<text x="376.7" y="150.4">J@@@@@L</text>
+<text x="381.5" y="158.4">"%Uh"</text>
+<path class="k" d="M453.7 200h4.8v8h-4.8zM448.9 208h14.4v8h-14.4z"/>
+<text x="453.7" y="206.4">,</text>
+<text x="448.9" y="214.4">@@8</text></g>
+<g class="f0 w">
+<path class="k" d="M190 206.0L202 195.7L214 185.5L226 175.8L238 166.5L250 157.6L262 149.1L274 141.0L286 133.6L298 126.9L310 121.1L322 116.4L334 112.6L346 109.7L358 107.4L370 105.6L382 104.1L394 102.8L406 101.6L418 100.5L430 99.7L442 99.3L454 99.2L466 99.4L478 100.1L490 101.3L502 102.9L514 104.8L526 107.2L538 109.9L550 113.2L562 116.9L574 121.2L586 126.2L598 131.7L610 137.9L622 144.4L634 151.1L646 158.0V0H190zM190 207.0L202 210.8L214 214.6L226 218.4L238 222.0L250 225.6L262 229.1L274 232.6L286 236.1L298 239.3L310 242.4L322 245.1L334 247.4L346 249.3L358 251.1L370 252.5L382 253.6L394 254.5L406 255.0L418 255.1L430 254.9L442 254.5L454 253.9L466 252.9L478 251.5L490 249.6L502 247.0L514 243.6L526 239.6L538 235.0L550 229.8L562 223.9L574 217.3L586 209.7L598 201.2L610 191.5L622 181.1L634 170.2L646 159.0V320H190zM0 0H190V320H0zM646 0H840V320H646z"/>
+<text x="511.5" y="62.4"><tspan class="l">/          .</tspan></text>
+<text x="453.7" y="70.4">,          /          /          <tspan class="l">,`</tspan></text>
+<text x="371.8" y="78.4"><tspan class="m">_...--</tspan>|<tspan class="m">-''''````</tspan>|"<tspan class="m">```'''--</tspan>\n<tspan class="m">.._</tspan>      _"         <tspan class="l">_</tspan>/</text>
+<text x="338.1" y="86.4"><tspan class="m">.</tspan><tspan class="l">-</tspan><tspan class="m">''``</tspan>       L  <tspan class="l">__</tspan>___,u&amp;uuuu,,,_uC<tspan class="l">_</tspan>   <tspan class="m">``'-</tspan>_d"        <tspan class="l">_</tspan>u"          ,<tspan class="l">'</tspan></text>
+<text x="323.7" y="94.4"><tspan class="m">`</tspan>    L   <tspan class="l">_</tspan>__uuu@@@@@@@@@@@@@@@@@@@@@@@@@@pu,qZ<tspan class="l">`</tspan> <tspan class="m">``-</tspan>   <tspan class="l">_</tspan>uY<tspan class="l">`</tspan>         ,^</text>
+<text x="304.4" y="102.4"><tspan class="m">`</tspan>     <tspan class="l">_</tspan>_u@q@@@@@@88UUhhYY"""""""""""YY%hU8@@@@@@@@@pu,<tspan class="l">_</tspan> _qO<tspan class="l">"        _</tspan>u7<tspan class="l">`</tspan></text>
+<text x="294.8" y="110.4"><tspan class="l">'</tspan>,  _,q@@8hh"""<tspan class="l">"`</tspan>                      <tspan class="d">`````</tspan> <tspan class="l">`"</tspan>""hU8@@@@@@@&amp;_<tspan class="m">`</tspan>      _qY<tspan class="l">`</tspan></text>
+<text x="299.6" y="118.4">Ju@UY"<tspan class="l">"</tspan><tspan class="d">`````                                   ````</tspan><tspan class="l">`"</tspan>"%O@@@@@u_<tspan class="l">_</tspan>_u@Y<tspan class="l">`</tspan></text>
+<text x="285.1" y="126.4">_u8h"<tspan class="l">`</tspan><tspan class="d">``                                                 ```</tspan>"YU@@@@@Z<tspan class="l">`               _</tspan>,r<tspan class="l">`</tspan></text>
+<text x="275.5" y="134.4">udY<tspan class="l">"</tspan><tspan class="d">``                                                         ``</tspan><tspan class="l">'</tspan>"%Q@@@u_<tspan class="l">_        _</tspan>_un"</text>
+<text x="261.1" y="142.4">_uh"<tspan class="d">``                                                              ```-</tspan>"%@@@@@@@@@@@UY"<tspan class="l">`</tspan></text>
+<text x="251.4" y="150.4">_pC<tspan class="l">`</tspan><tspan class="d">`                                                                    ```</tspan><tspan class="l">!</tspan>"hQ@@"""<tspan class="l">`</tspan></text>
+<text x="241.8" y="158.4">,d"<tspan class="d">``                                                                       ````-!</tspan>"%</text>
+<text x="232.2" y="166.4">un<tspan class="l">"</tspan><tspan class="d">`                                                                            ````</tspan><tspan class="l">,^</tspan></text>
+<text x="222.5" y="174.4">uC<tspan class="l">"</tspan><tspan class="d">`                                                                               `</tspan><tspan class="l">,r</tspan></text>
+<text x="212.9" y="182.4">uC<tspan class="l">"</tspan><tspan class="d">``</tspan>                                                                               <tspan class="l">_/`</tspan></text>
+<text x="203.3" y="190.4">uC<tspan class="l">"</tspan><tspan class="d">``</tspan>                                                                               <tspan class="l">_/`</tspan></text>
+<text x="193.6" y="198.4">uC<tspan class="l">\</tspan><tspan class="m">/</tspan><tspan class="d">``</tspan>                                                                              <tspan class="l">_/`</tspan></text>
+<text x="188.8" y="206.4">C<tspan class="l">\</tspan><tspan class="m">^`</tspan><tspan class="d">``</tspan>                                                                             <tspan class="l">_r`</tspan></text>
+<text x="184.0" y="214.4"><tspan class="m">-`</tspan>   <tspan class="l">._                                                                          _,^`</tspan></text>
+<text x="217.7" y="222.4"><tspan class="l">`^-.,                                                                   ,r"\</tspan></text>
+<text x="241.8" y="230.4"><tspan class="l">`'--._                                                         _,r"    `</tspan></text>
+<text x="270.7" y="238.4"><tspan class="l">`^--._                                               _,=%`</tspan></text>
+<text x="299.6" y="246.4"><tspan class="l">`^--..__                                 __,-r"`   '.</tspan></text>
+<text x="333.3" y="254.4"><tspan class="l">``"^----...,____________,,..--~-^"``\</tspan></text>
+<text x="410.4" y="262.4"><tspan class="m">````</tspan>                 <tspan class="l">`</tspan></text>
+</g>
+<g class="f1 w">
+<path class="k" d="M190 206.0L202 200.1L214 194.3L226 188.8L238 183.5L250 178.4L262 173.4L274 168.7L286 164.3L298 160.4L310 157.0L322 154.3L334 152.2L346 150.6L358 149.3L370 148.4L382 147.6L394 146.8L406 146.0L418 145.2L430 144.5L442 144.0L454 143.7L466 143.5L478 143.5L490 143.7L502 144.0L514 144.4L526 144.9L538 145.5L550 146.2L562 147.2L574 148.3L586 149.8L598 151.6L610 153.5L622 155.6L634 157.7L646 159.9V0H190zM190 207.0L202 210.8L214 214.5L226 218.1L238 221.6L250 225.0L262 228.2L274 231.4L286 234.5L298 237.4L310 240.0L322 242.4L334 244.4L346 246.2L358 247.7L370 249.0L382 250.0L394 250.7L406 251.1L418 251.1L430 250.8L442 250.3L454 249.7L466 248.7L478 247.3L490 245.4L502 242.8L514 239.6L526 235.7L538 231.2L550 226.2L562 220.6L574 214.3L586 207.2L598 199.3L610 190.5L622 180.9L634 170.9L646 160.7V320H190zM0 0H190V320H0zM646 0H840V320H646z"/>
+<text x="410.4" y="86.4"><tspan class="m">.......-----.....</tspan></text>
+<text x="347.8" y="94.4"><tspan class="m">..---''````                     ```'---..</tspan></text>
+<text x="333.3" y="102.4"><tspan class="m">``                                          ```-.</tspan></text>
+<text x="309.2" y="110.4"><tspan class="m">`                                                      `</tspan>        <tspan class="l">.</tspan></text>
+<text x="506.7" y="118.4">,<tspan class="l">'</tspan>        _/<tspan class="l">`</tspan>       _&gt;<tspan class="l">'</tspan>        ,<tspan class="l">-`</tspan></text>
+<text x="448.9" y="126.4"><tspan class="l">_</tspan>/        _/<tspan class="l">`      _</tspan>un<tspan class="l">`</tspan>      _uY<tspan class="l">`</tspan>      _u="</text>
+<text x="386.3" y="134.4"><tspan class="l">__</tspan>_C_,uuuqq@@@@@@@@@@@@@@@@@@@@@@@ppuuuuq@C<tspan class="l">_</tspan>    _uph"<tspan class="m">`</tspan></text>
+<text x="333.3" y="142.4"><tspan class="l">_</tspan>__&amp;uuq@@@@@@@@@@@@@@@@@@@@888@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@C<tspan class="l">_             _</tspan>,-<tspan class="l">-`</tspan></text>
+<text x="294.8" y="150.4"><tspan class="l">`</tspan>s_,uq@@@8UUhhYYY""""""<tspan class="l">""`</tspan>                   <tspan class="d">`</tspan><tspan class="l">````""</tspan>"""""YY%UU8@@@@@@@@puuuuuuuqph""</text>
+<text x="280.3" y="158.4"><tspan class="l">_</tspan>_u@8UY""<tspan class="l">"`</tspan><tspan class="d">`                                               ```````-</tspan><tspan class="l">-"</tspan>7hhhUO@hY"""<tspan class="l">``</tspan></text>
+<text x="261.1" y="166.4"><tspan class="l">_</tspan>,udh""<tspan class="l">`</tspan><tspan class="d">```                                                          ```````--</tspan><tspan class="l">\/</tspan></text>
+<text x="246.6" y="174.4">_udh"<tspan class="l">`</tspan><tspan class="d">```                                                                  ````</tspan><tspan class="l">_/`</tspan></text>
+<text x="227.3" y="182.4">_uoh"<tspan class="l">`</tspan><tspan class="d">``</tspan>                                                                         <tspan class="l">_/`</tspan></text>
+<text x="208.1" y="190.4"><tspan class="l">_</tspan>_uh"<tspan class="l">`</tspan><tspan class="d">``</tspan>                                                                           <tspan class="l">_r`</tspan></text>
+<text x="193.6" y="198.4">_uoC<tspan class="l">"</tspan><tspan class="d">-```</tspan>                                                                           <tspan class="l">,r`</tspan></text>
+<text x="188.8" y="206.4">nC<tspan class="l">=</tspan><tspan class="m">"`</tspan><tspan class="d">```</tspan>                                                                          <tspan class="l">_&gt;"</tspan></text>
+<text x="184.0" y="214.4"><tspan class="m">-`</tspan>  <tspan class="l">`._</tspan><tspan class="d">`</tspan>                                                                        <tspan class="l">_ur`</tspan></text>
+<text x="217.7" y="222.4"><tspan class="l">`^--._                                                                _.r` ".</tspan></text>
+<text x="246.6" y="230.4"><tspan class="l">`^--._                                                      _,=^`</tspan></text>
+<text x="275.5" y="238.4"><tspan class="l">`^--.._                                          __.="`'.</tspan></text>
+<text x="309.2" y="246.4"><tspan class="l">`"^---..__                        ___,--=C`</tspan><tspan class="m">`</tspan>      <tspan class="l">`</tspan></text>
+<text x="357.4" y="254.4"><tspan class="l">``"^^^^-----------^^^"""``     '</tspan></text>
+</g>
+<g class="f2 w">
+<path class="k" d="M190 206.0L202 204.3L214 202.6L226 201.0L238 199.4L250 197.8L262 196.2L274 194.6L286 193.1L298 191.8L310 190.7L322 189.8L334 189.3L346 188.9L358 188.6L370 188.5L382 188.3L394 188.1L406 187.7L418 187.1L430 186.5L442 186.0L454 185.4L466 184.8L478 184.2L490 183.5L502 182.6L514 181.5L526 180.2L538 178.8L550 177.2L562 175.5L574 173.8L586 172.0L598 170.2L610 168.2L622 166.1L634 163.9L646 161.7V0H190zM190 207.0L202 210.7L214 214.3L226 217.9L238 221.2L250 224.4L262 227.4L274 230.3L286 233.0L298 235.6L310 237.9L322 239.9L334 241.7L346 243.2L358 244.6L370 245.7L382 246.5L394 247.1L406 247.4L418 247.3L430 247.0L442 246.5L454 245.7L466 244.7L478 243.3L490 241.4L502 238.9L514 235.8L526 232.0L538 227.7L550 222.9L562 217.5L574 211.5L586 204.9L598 197.6L610 189.4L622 180.7L634 171.6L646 162.3V320H190zM0 0H190V320H0zM646 0H840V320H646z"/>
+<text x="367.0" y="102.4"><tspan class="m">.. ---- `````````````````````----..</tspan></text>
+<text x="342.9" y="110.4"><tspan class="m">``                                       ``` -</tspan></text>
+<text x="314.0" y="118.4"><tspan class="m">`                                                     `</tspan></text>
+<text x="593.4" y="126.4"><tspan class="m">`</tspan></text>
+<text x="627.1" y="150.4"><tspan class="l">__</tspan>__,.-<tspan class="l">-`</tspan></text>
+<text x="559.7" y="158.4"><tspan class="l">__</tspan>__,uuqq@@@@@@@@@L,,________,.<tspan class="l">.</tspan></text>
+<text x="492.2" y="166.4"><tspan class="l">__</tspan>__,,,uuqq@@@@@@@@@@@@@@8@@88@8UUhhY""""<tspan class="l">``</tspan></text>
+<text x="400.7" y="174.4"><tspan class="l">__</tspan>___,,uuuuqp@@@@@@@@@@@@@@@@@@@@8OUhY"""<tspan class="l">"`</tspan><tspan class="d">----</tspan><tspan class="l">_/`</tspan></text>
+<text x="294.8" y="182.4"><tspan class="l">-</tspan>,<tspan class="l">__</tspan>___,uuupuqq@@@@@@@@@@@@@@@@@@@@@@@@@88OUUhhY""""<tspan class="l">"`</tspan><tspan class="d">`````````````</tspan><tspan class="l">_r`</tspan></text>
+<text x="256.2" y="190.4"><tspan class="l">_</tspan>__,uuq@@88UUUhhhhhYYYYYYYYYY""""""""""<tspan class="l">"""`</tspan>          <tspan class="d">````               `</tspan><tspan class="l">,r`</tspan></text>
+<text x="203.3" y="198.4"><tspan class="l">_</tspan>___uuuumUhY""""<tspan class="l">"`</tspan><tspan class="d">` ````````</tspan>                                                     <tspan class="l">_&gt;"</tspan></text>
+<text x="188.8" y="206.4">nUhC""<tspan class="l">""</tspan><tspan class="d">````````</tspan>                                                                 <tspan class="l">_,r`</tspan></text>
+<text x="184.0" y="214.4"><tspan class="m">-`</tspan>  <tspan class="l">`.__</tspan><tspan class="d">```</tspan>                                                                    <tspan class="l">_,n"</tspan></text>
+<text x="217.7" y="222.4"><tspan class="l">`^--._                                                               ,-^`  `-</tspan></text>
+<text x="246.6" y="230.4"><tspan class="l">`^--.._                                                   _,=%"</tspan></text>
+<text x="280.3" y="238.4"><tspan class="l">`^^--..__                                    __,--"`   '.</tspan></text>
+<text x="318.9" y="246.4"><tspan class="l">``"^----....,______________,,..--~-^"``\</tspan></text>
+<text x="395.9" y="254.4"><tspan class="l">```````</tspan><tspan class="m">`</tspan>                <tspan class="l">`</tspan></text>
+</g>
+<g class="f3 w">
+<path class="k" d="M190 206.0L202 207.6L214 209.2L226 210.7L238 212.1L250 213.4L262 214.4L274 215.4L286 216.2L298 216.9L310 217.6L322 218.3L334 218.9L346 219.5L358 220.1L370 220.6L382 220.9L394 221.1L406 221.0L418 220.7L430 220.1L442 219.5L454 218.8L466 217.9L478 216.8L490 215.3L502 213.5L514 211.2L526 208.5L538 205.4L550 202.0L562 198.2L574 194.1L586 189.7L598 185.0L610 179.9L622 174.5L634 168.9L646 163.2V0H190zM190 207.0L202 210.6L214 214.2L226 217.6L238 220.9L250 223.9L262 226.8L274 229.4L286 231.9L298 234.1L310 236.1L322 237.9L334 239.5L346 240.9L358 242.1L370 243.1L382 243.8L394 244.3L406 244.5L418 244.4L430 243.9L442 243.3L454 242.6L466 241.5L478 240.1L490 238.2L502 235.8L514 232.7L526 229.1L538 224.9L550 220.2L562 215.0L574 209.3L586 203.0L598 196.2L610 188.6L622 180.6L634 172.2L646 163.6V320H190zM0 0H190V320H0zM646 0H840V320H646z"/>
+<text x="391.1" y="110.4"><tspan class="m">---   ````````````````   --</tspan></text>
+<text x="347.8" y="118.4"><tspan class="m">``                                       ```</tspan></text>
+<text x="641.6" y="150.4"><tspan class="l">_</tspan></text>
+<text x="627.1" y="158.4">_u@@</text>
+<text x="603.0" y="166.4"><tspan class="l">_</tspan>,u@@@@@@uu,,___<tspan class="l">_</tspan></text>
+<text x="578.9" y="174.4"><tspan class="l">_</tspan>_uq@@@@@@@@8UUhhYYY""""^~~<tspan class="l">-</tspan></text>
+<text x="559.7" y="182.4">_,u@@@@@@UC<tspan class="l">"|/`</tspan></text>
+<text x="530.8" y="190.4"><tspan class="l">_</tspan>_uq@@@@@@8hhYY"J<tspan class="l">"`</tspan></text>
+<text x="487.4" y="198.4"><tspan class="l">__</tspan>__uuq@@@@@@@@Uh"<tspan class="l">`</tspan><tspan class="d">``</tspan><tspan class="l">`,r`</tspan></text>
+<text x="188.8" y="206.4">nouqu,___<tspan class="l">__                                    ___</tspan>___,uuuuq@@@@@@@@@@@@OhY"<tspan class="l">`</tspan><tspan class="d">```</tspan> <tspan class="l">`,="</tspan></text>
+<text x="184.0" y="214.4"><tspan class="m">-`</tspan>   <tspan class="l">\|</tspan>""""Yh%hUUUU@@@@@@pppppppppppppp@@@@@@@@@@@@@@@@@@@@@@@@8UUhY""<tspan class="l">`</tspan><tspan class="d">````</tspan>   <tspan class="l">_,r"</tspan></text>
+<text x="217.7" y="222.4"><tspan class="l">`'--.__</tspan><tspan class="d">`````  `</tspan><tspan class="l">```""</tspan>"""""""""YYYYhhhhhhhhYYYY"""""""<tspan class="l">"`</tspan>     <tspan class="d">``</tspan>      <tspan class="l">_,=^`</tspan></text>
+<text x="246.6" y="230.4"><tspan class="l">``^--.._`</tspan>            <tspan class="d">`</tspan>                                  <tspan class="l">_,-="`</tspan></text>
+<text x="285.1" y="238.4"><tspan class="l">`'^---..___                             ___,-=^"`</tspan></text>
+<text x="333.3" y="246.4"><tspan class="l">```"^^--------------------^^""``</tspan></text>
+</g>
+<g class="f4 w">
+<path class="k" d="M0 0H840V320H0z"/>
+<text x="386.3" y="118.4"><tspan class="m">``````                   `````</tspan></text>
+<text x="333.3" y="126.4"><tspan class="m">`                                                `</tspan></text>
+<text x="631.9" y="158.4">_u@</text>
+<text x="617.5" y="166.4"><tspan class="l">_</tspan>u@@@h</text>
+<text x="603.0" y="174.4">_u@@@@@@@@@@@puu,_<tspan class="l">_</tspan></text>
+<text x="588.6" y="182.4">_u@@@@@@@ZC""<tspan class="l">"``````</tspan>"""^~<tspan class="l">-</tspan></text>
+<text x="569.3" y="190.4"><tspan class="l">_</tspan>,q@@@@h"U@C""""""^<tspan class="l">'</tspan></text>
+<text x="550.0" y="198.4"><tspan class="l">_</tspan>_u@@@@@@"<tspan class="l">`   `</tspan>""=~.<tspan class="l">_</tspan></text>
+<text x="188.8" y="206.4">nuuu<tspan class="l">_                                                                  _</tspan>,u@@@@@8Q@""""^~<tspan class="l">--</tspan></text>
+<text x="184.0" y="214.4"><tspan class="m">-'`</tspan><tspan class="l">`</tspan>""%uu,_<tspan class="l">_                                                      _</tspan>_,u@@@@@@@h"<tspan class="l">`</tspan>  "%L</text>
+<text x="227.3" y="222.4"><tspan class="l">`</tspan>""%houu,__<tspan class="l">__                                  __</tspan>__,uuq@@@@@@@@@U""""^<tspan class="l">-    `</tspan>"~.<tspan class="l">_</tspan></text>
+<text x="261.1" y="230.4"><tspan class="l">`</tspan>"""%hO@@@pppuuuuuuuu,,,,,uuuuuuuqq@@@@@@@@@@@@@@@8hh"<tspan class="l">`</tspan> ^@<tspan class="l">_              `</tspan></text>
+<text x="290.0" y="238.4">J<tspan class="l">` ``</tspan>"""""QhhUU88@@@@@@@@@@@@@@8OUUhhY""%C<tspan class="l">`        `</tspan>%,</text>
+<text x="285.1" y="246.4"><tspan class="l">-`</tspan>         Z         J"        JL         Q            ^<tspan class="l">-</tspan></text>
+<text x="338.1" y="254.4">`         J`         %          %<tspan class="l">_</tspan></text>
+<text x="444.1" y="262.4">\</text>
+</g>
+<g class="b">
+<g class="w"><text x="444.1" y="30.4"><tspan class="l">__,__,,_,</tspan>__,__u<tspan class="l">.__,____</tspan></text>
+<text x="371.8" y="38.4"><tspan class="l">___,,_</tspan>uuzuqUuU@@@@@UU@@@@@@@UU@@UUUU@UUUUp@quuu_<tspan class="l">___</tspan></text>
+<text x="328.5" y="46.4"><tspan class="l">__</tspan>,;uuuu@UUUU@@@UUUVV7"""<tspan class="l">"""`````````       ````"""</tspan>""""hhUU@Upu,<tspan class="l">_</tspan></text>
+<text x="299.6" y="54.4"><tspan class="l">_-</tspan>,uq@@@@UUUVY""<tspan class="l">"'``                                              `""</tspan>"VU@u,<tspan class="l">_</tspan></text>
+<text x="280.3" y="62.4"><tspan class="l">_</tspan>;uUUU@Uh"<tspan class="l">""`                                                               `"</tspan>"%qu<tspan class="l">_</tspan></text>
+<text x="261.1" y="70.4"><tspan class="l">_</tspan>uo@@U7"<tspan class="l">"`                                                                           `</tspan>"hu,</text>
+<text x="246.6" y="78.4">,u@@h"<tspan class="l">"`                                                                                    '"-.</tspan></text>
+<text x="227.3" y="86.4"><tspan class="l">_</tspan>uu@Uh<tspan class="l">"`</tspan></text>
+<text x="217.7" y="94.4">,@@V"<tspan class="l">`</tspan></text>
+<text x="208.1" y="102.4">uUY<tspan class="l">"`</tspan></text>
+<text x="203.3" y="110.4"><tspan class="l">``</tspan></text></g>
+</g>
+</svg>
